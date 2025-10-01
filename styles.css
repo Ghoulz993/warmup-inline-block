@@ -1,0 +1,22 @@
+html {
+    font-family: sans-serif;
+}
+
+.page-title {
+    font-weight: 500;
+
+}
+
+.room-heading {
+    font-family: serif;
+}
+.house-item {
+    font-family: "Roboto Mono", monospace;
+    border-style: solid;
+    border-width: 4px;
+    border-color: #555;
+    border-radius: 10px;
+    padding: 20px;
+    display: inline-block;
+    margin: 4px;
+}
